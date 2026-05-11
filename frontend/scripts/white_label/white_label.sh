@@ -3,8 +3,8 @@
 # Default values
 APP_NAME="AppFlowy"
 APP_IDENTIFIER="com.appflowy.appflowy"
-COMPANY_NAME="AppFlowy Inc."
-COPYRIGHT="Copyright © 2025 AppFlowy Inc."
+COMPANY_NAME="TunaSoft Tech"
+COPYRIGHT="Copyright © 2026 TunaSoft Tech"
 ICON_PATH=""
 WINDOWS_ICON_PATH=""
 FONT_PATH=""
